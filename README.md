@@ -5,7 +5,7 @@
 * Sensors always function
 * Each track is one-way
 * Each present signal will be precceeded by an approach signal
-* Each depart will be preceded by an 
+* Each depart will be preceded by the depart of a train
 
 
 
@@ -45,6 +45,9 @@
 | 22     | The arms will never be down without the alarm                |
 | 23     | The alarm will always be on if a train is present            |
 | 24     | A train must be present before departing                     |
+
+
+
 
 
 | number | invariant |
