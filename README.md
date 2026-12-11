@@ -6,7 +6,8 @@
 * Each track is one-way
 * Each present signal will be precceeded by an approach signal
 * Each depart will be preceded by the depart of a train
-
+*
+*
 
 
 # Session 2
